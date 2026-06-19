@@ -1,0 +1,15 @@
+{
+  "name": "lens-2.0",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm start --prefix server",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build:client": "npm run build --prefix client",
+    "prod:client": "npm run preview --prefix client -- --port 5173",
+    "prod": "concurrently \"npm run dev:server\" \"npm run prod:client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
